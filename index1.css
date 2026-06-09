@@ -1,0 +1,227 @@
+img {
+    max-width: 200px;
+    height: 200px;
+}
+h5 {
+    color: green;
+    font-size: 15px;
+    margin-top: 10px;
+}
+h1 {
+    color: black;
+    font-size: 30px;
+    margin-top: 5px;
+}
+p {
+    color: black;
+    font-size: 20px;
+    margin-top: 10px;
+}
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.post1 button { background-color: green;}
+.post2 button { background-color: orange;}
+.post3 button { background-color: indigo;}
+.post4 button { background-color: brown;}
+.post5 button { background-color: teal;}
+
+.post1 h5 { color: green;}
+.post2 h5 { color: orange;}
+.post3 h5 { color: indigo;}
+.post4 h5 { color: brown;}
+.post5 h5 { color: teal;}
+
+post1 img { max-width: 200px; height: 250px;}
+.post2 img { max-width: 300px; height: 350px;}
+.post3 img { max-width: 400px; height: 450px;}
+.post4 img { max-width: 500px; height: 550px;}
+.post5 img { max-width: 100px; height: 150px;}
+     
+body {
+    background-color: whitesmoke;
+}
+div {
+    padding: 20px;
+}
+section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+img {
+    max-width: 300px;
+    height: 300px;
+}
+h5 {
+    color: orange;
+    font-size: 15px;
+    margin-top: 10px;
+}
+h1 {
+    color: black;
+    font-size: 30px;
+    margin-top: 5px;
+}
+p {
+    color: black;
+    font-size: 20px;
+    margin-top: 10px;
+}
+button {
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+body {
+    background-color: whitesmoke;
+}
+div {
+    padding: 20px;
+}
+section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+img {
+    max-width: 200px;
+    height: 250px;
+}
+h5 {
+    color: indigo;
+    font-size: 15px;
+    margin-top: 10px;
+}
+h1 {
+    color: black;
+    font-size: 30px;
+    margin-top: 5px;
+}
+p {
+    color: black;
+    font-size: 20px;
+    margin-top: 10px;
+}
+button {
+    background-color: indigo;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+body {
+    background-color: whitesmoke;
+}
+div {
+    padding: 20px;
+}
+section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+img {
+    max-width: 200px;
+    height: 250px;
+}
+h5 {
+    color: brown;
+    font-size: 15px;
+    margin-top: 10px;
+}
+h1 {
+    color: black;
+    font-size: 30px;
+    margin-top: 5px;
+}
+p {
+    color: black;
+    font-size: 20px;
+    margin-top: 10px;
+}
+button {
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+body {
+    background-color: whitesmoke;
+}
+div {
+    padding: 20px;
+}
+section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+img {
+    max-width: 200px;
+    height: 250px;
+}
+h5 {
+    color: teal;
+    font-size: 15px;
+    margin-top: 10px;
+}
+h1 {
+    color: black;
+    font-size: 30px;
+    margin-top: 5px;
+}
+p {
+    color: black;
+    font-size: 20px;
+    margin-top: 10px;
+}
+button {
+    background-color: teal;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+body {
+    background-color: whitesmoke;
+}
+div {
+    padding: 20px;
+}
+section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 20px auto;
+}
